@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chaitanya Lahari - Portfolio</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f2f5ff;
+        }
+
+        header {
+            background-color: #263b70;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: #17264d;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        section {
+            background-color: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #263b70;
+        }
+
+        .skills {
+            background-color: #e3eaff;
+            padding: 10px;
+            margin: 8px;
+            display: inline-block;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #263b70;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Chaitanya Lahari</h1>
+        <p>B.Tech Student | Aspiring Software Developer</p>
+        <p>NRI College</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! My name is Chaitanya Lahari.
+            I am currently pursuing B.Tech at NRI College.
+            I am interested in learning programming,
+            web development and new technologies.
+            My goal is to become a skilled software developer.
+        </p>
+    </section>
+
+    <section id="education">
+        <h2>My Education</h2>
+
+        <h3>B.Tech</h3>
+        <p>College: NRI College</p>
+
+        <h3>Intermediate</h3>
+        <p>College: Siddartha Junior College</p>
+        <p>Marks: 974</p>
+
+        <h3>SSC (10th Class)</h3>
+        <p>School: Add your school name</p>
+        <p>Marks: Add your SSC marks</p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <span class="skills">HTML</span>
+        <span class="skills">CSS</span>
+        <span class="skills">Python</span>
+        <span class="skills">Communication</span>
+        <span class="skills">Problem Solving</span>
+    </section>
+
+    <section>
+        <h2>Career Objective</h2>
+        <p>
+            To develop my technical knowledge,
+            improve my programming skills and
+            build innovative projects using technology.
+        </p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Name: Chaitanya Lahari</p>
+        <p>Email: Add your email address</p>
+        <p>Phone: Add your phone number</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Chaitanya Lahari | My Portfolio</p>
+    </footer>
+
+</body>
+</html>
